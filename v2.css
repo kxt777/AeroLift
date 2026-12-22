@@ -1,0 +1,105 @@
+/* Shared chapter rhythm */
+.home-page { color:var(--text) }
+.eyebrow,.evidence-copy>span,#takeoff .film-title span {
+  display:block; color:var(--link); text-transform:uppercase;
+  font:650 12px/1.4 "Segoe UI",sans-serif; letter-spacing:.15em; margin:0 0 14px;
+}
+#research { padding:var(--heading-gap) 0 0 }
+.compare-heading { font-size:clamp(24px,2.6vw,40px); letter-spacing:-.045em; margin:0 0 18px }
+.fleet .airframe-sub { font-size:15px }
+#principle { border-top:1px solid #dde6eb; padding-bottom:20px }
+#principle .physics-caption { max-width:86ch; text-align:center; font-size:15px; color:var(--muted); margin:22px auto 0 }
+.story .eyebrow { margin-bottom:8px }
+.story .hero-kicker { color:#4b5d70 }
+.v2-head { text-align:center; margin-bottom:var(--heading-gap) }
+.v2-head h2,#takeoff .v2-head h2 { margin:0; font-size:clamp(36px,4.8vw,72px); font-weight:600; line-height:1.04; letter-spacing:-.055em }
+.v2-head em { color:var(--link) }
+.v2-head p { margin:18px auto 0; color:var(--muted); max-width:68ch; font-size:clamp(16px,1.35vw,20px); line-height:1.55; text-wrap:balance }
+
+/* Evidence and sample parameters */
+#validation { background:linear-gradient(#0b2234,#030c15 75%,#000); margin-inline:calc(50% - 50vw); padding-inline:calc(50vw - 50%) }
+#validation #takeoff { display:block; padding:clamp(36px,5.2vh,76px) 0 clamp(45px,6vh,80px); box-shadow:none; background:none; clip-path:none; text-align:left }
+#takeoff .eyebrow,#takeoff .v2-head em { color:#77ceff }
+#takeoff .v2-head { margin-bottom:clamp(24px,3.6vh,44px) }
+.evidence { display:grid; grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,48px);max-width:min(100%,139vh);margin:auto }
+.evidence article { display:flex; flex-direction:column; min-width:0 }
+#takeoff .film,.hardware { width:100%; aspect-ratio:16/9; border-radius:var(--radius); box-shadow:0 0 0 1px #ffffff1f; overflow:hidden; position:relative }
+.hardware { background:radial-gradient(ellipse at 50% 20%,#fff 12%,#e1ebf1 94%) }
+.inspect { display:block; position:absolute; inset:0; width:100%; height:100%; cursor:zoom-in; padding:5% 6% 10% }
+.inspect img { width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply }
+.inspect span { position:absolute; right:14px; top:12px; font-size:23px; color:#264862 }
+.hardware-switch { position:absolute; display:flex; left:50%; transform:translateX(-50%); bottom:5%; padding:3px; border-radius:24px; background:#d3dfe9; color:#344c61 }
+.hardware-switch button { padding:6px 14px; border-radius:22px; font-size:13px; font-weight:550; color:inherit }
+.hardware-switch button[aria-pressed=true] { background:#fff; color:#0f2638; box-shadow:0 2px 6px #09294320 }
+#validation #takeoff .film-title,.evidence-copy { max-width:none; padding:22px 0 18px; margin:0 }
+#takeoff .film-title span,.evidence-copy>span { color:#79c6ec; margin-bottom:6px; font-size:11px }
+.evidence h3,.market-layout h3 { font-size:clamp(23px,2.15vw,32px); line-height:1.16; letter-spacing:-.036em; font-weight:600; margin:0 }
+#validation #takeoff .test-scope,.evidence-copy p,.market-layout p { margin:10px 0 0; font-size:clamp(15px,1.15vw,17px); color:#bdccd8; line-height:1.5; max-width:60ch }
+.sample { margin-top:auto; border-top:1px solid #ffffff36; padding-top:13px }
+.sample small { display:block; color:#f0cc8d; font-size:13px; font-weight:500 }
+.sample dl,.forecast dl { display:flex; margin:12px 0 0; gap:8px }
+.sample dl>div,.forecast dl>div { display:flex; flex-direction:column; flex:1; gap:4px }
+.sample dd,.forecast dd { margin:0; font-size:clamp(28px,2.7vw,42px); letter-spacing:-.045em; line-height:1.08; font-weight:550; font-variant-numeric:tabular-nums }
+.sample dd { order:-1 }
+.sample b { font-size:.52em; font-weight:450; letter-spacing:0 }
+.sample dt { color:#b3c2d1; font-size:14px }
+
+/* Market assumptions */
+.market { padding:var(--section-space) 0 }
+.market-layout { display:grid; grid-template-columns:1fr 1fr; gap:6%; align-items:center }
+.forecast { padding:clamp(22px,3vw,42px); border-radius:var(--radius);background:linear-gradient(130deg,#e4f3fc,#f2f6fa) }
+.market-layout p { color:var(--muted) }
+.forecast dl { margin:26px 0 30px }
+.forecast dt { font-size:13px; letter-spacing:.08em; font-weight:650 }
+.forecast small { font-size:14px; color:#496175 }
+.forecast dl>div:last-child,.forecast output { color:var(--link) }
+.forecast label { display:flex; justify-content:space-between; gap:16px; font-weight:600; font-size:16px }
+#buyers { accent-color:var(--link); width:100%; margin:10px 0 0; cursor:pointer; display:block; appearance:auto }
+.revenue { list-style:none; counter-reset:stage; padding:0; margin:0 }
+.revenue li { position:relative; padding-left:48px; counter-increment:stage }
+.revenue li::before { content:counter(stage,decimal-leading-zero); position:absolute; left:0; color:var(--link); font:600 17px/1.7 "Segoe UI",sans-serif }
+.revenue li+li { margin-top:20px; border-top:1px solid #dbe5ed; padding-top:20px }
+.revenue h3 { font-size:clamp(21px,1.8vw,28px) }
+.revenue p { margin-top:5px }
+@media(max-width:900px) {
+  .market-layout { gap:24px }
+  .forecast small { font-size:12px }
+  .hardware-switch button { font-size:12px; padding:5px 10px }
+  .inspect { padding-bottom:13% }
+}
+@media(max-width:760px) {
+  .evidence,.market-layout { grid-template-columns:1fr; gap:36px }
+  #takeoff .v2-head h2 { font-size:clamp(32px,9.5vw,50px) }
+  #validation #takeoff .film-title,.evidence-copy { padding:18px 0 14px }
+  #validation #takeoff { padding-block:40px }
+  .forecast label { font-size:14px }
+  .forecast dd { font-size:clamp(23px,6.4vw,30px) }
+  .forecast dl { margin:22px 0 }
+  .story .eyebrow { font-size:10px; margin:0 0 3px }
+  .home-page .bar nav a { font-size:clamp(10px,3.05vw,13px) }
+  .inspect span { right:9px;top:6px }
+  .revenue li { padding-left:35px }
+}
+
+header.on-dark { background:rgba(8,27,43,.96) }
+header.on-dark nav a { color:#c1d2dd }
+header:not(.over-photo):not(.on-dark) { background:rgba(255,255,255,.94) }
+@media(min-width:761px) {
+  #principle { padding-top:clamp(36px,5vh,72px) }
+  #principle .physics-caption { margin-top:10px }
+  #physics-flow { width:100%; max-width:62vh; margin:auto }
+}
+@media(min-width:761px) and (max-height:820px) {
+  #validation #takeoff { padding-block:24px }
+  #takeoff .eyebrow { margin-bottom:6px }
+  #takeoff .v2-head h2 { font-size:clamp(36px,6.4vh,54px) }
+  #takeoff .v2-head { margin-bottom:20px }
+  .evidence { max-width:min(100%,134vh) }
+  #validation #takeoff .film-title,.evidence-copy { padding:14px 0 }
+  #takeoff .film-title span,.evidence-copy>span { margin-bottom:3px }
+  .evidence h3 { font-size:24px }
+  #validation #takeoff .test-scope,.evidence-copy p { font-size:15px; margin-top:6px; line-height:1.4 }
+  .sample { padding-top:8px }
+  .sample dl { margin-top:7px }
+  .sample dd { font-size:28px }
+}

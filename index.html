@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="description" content="Meet AeroLift, a 650 g prototype with replaceable Magnus blades for research into low-speed coastal inspections.">
+<title>AeroLift V4 · Coastal inspection</title><link rel="icon" type="image/webp" href="team-emblem.webp"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="coastal.css"><link rel="stylesheet" href="v2.css"><link rel="stylesheet" href="business.css"><link rel="stylesheet" href="v4.css"></head>
+<body id="top" class="home-page"><a class="skip" href="#main">Skip to content</a>
+<header class="over-photo"><div class="shell bar"><a href="#top" class="brand"><img class="brand-emblem" src="team-emblem.webp" alt=""><span>AeroLift</span></a>
+<nav aria-label="Main navigation"><a href="#top">Home</a><a href="#background">Background</a><a href="#innovation">Innovation</a><a href="#validation">Validation</a><a href="#business">Business</a><a href="#about">About Us</a></nav>
+<a class="launch" href="#flight">Demo <span>↓</span></a></div></header>
+<main class="shell" id="main">
+<section class="coast" aria-labelledby="team-name">
+  <img src="assets/hero.jpg" alt="AeroLift twin-rotor prototype against a blue sky" fetchpriority="high">
+  <h1 id="team-name">AeroLift</h1>
+  <p class="vision"><span>Safer inspections.</span> <span>Smarter flight.</span> <span>A sustainable future.</span></p>
+  <p class="product-line">A Magnus-effect aircraft for coastal inspection.</p>
+</section>
+<section id="background" aria-labelledby="bg-heading">
+<div class="bg-head"><span class="eyebrow">Background</span>
+  <h2 id="bg-heading">Protecting the infrastructure<br> <em>we depend on.</em></h2>
+  <p class="bg-lead">Seawalls protect coastal communities. Bridges connect them. Inspectors need clear, overlapping images to spot damage along both. How can a camera stay on course when the wind shifts?</p>
+</div>
+<div class="field-grid">
+  <article class="field-card">
+    <a class="paper-image" href="assets/breakwater.jpg" target="_blank" rel="noopener" aria-label="Open full Figure 5 showing Puntilla breakwater">
+      <img src="assets/breakwater.jpg" alt="The long, narrow Puntilla breakwater extending into the bay in Cádiz">
+    </a>
+    <div class="field-copy">
+      <h3>Seawalls &amp; breakwaters</h3>
+      <p>Mapping a 1.7 km breakwater took 5.83 km of overlapping flight paths in light winds. Gaps in coverage can mean another pass.</p>
+      <p class="hypothesis">Can rotor speed control keep images overlapping as the wind changes?</p>
+      <a class="paper" href="https://doi.org/10.3390/rs17010071" target="_blank" rel="noopener" title="Application of UAV-SfM Photogrammetry to Monitor Deformations of Coastal Defense Structures">García-López et al. (2025) ↗<small>Remote Sensing · Fig. 5</small></a>
+    </div>
+  </article>
+  <article class="field-card">
+    <a class="paper-image bridge-image" href="assets/bridge.png" target="_blank" rel="noopener" aria-label="Open full Figure 6 showing both bridge sites">
+      <img src="assets/bridge.png" alt="Geobukseon Bridge, the sea crossing used in the Korean field study">
+    </a>
+    <div class="field-copy">
+      <h3>Sea-crossing bridges</h3>
+      <p>Researchers mapped Korea’s Geobukseon Bridge by drone. <a href="https://doi.org/10.3390/fluids8120321" target="_blank" rel="noopener">Wang et al. (2023)</a> modeled how wind around bridge piers affects inspection routes.</p>
+      <p class="hypothesis">Could adjusting lift in gusts help keep the camera steady along a span?</p>
+      <a class="paper" href="https://doi.org/10.3390/rs12183022" target="_blank" rel="noopener" title="Bridge Inspection Using Unmanned Aerial Vehicle Based on HG-SLAM: Hierarchical Graph-Based SLAM">Jung et al. (2020) ↗<small>Remote Sensing · Fig. 6b</small></a>
+    </div>
+  </article>
+</div>
+<p class="figure-credit">Figures from the cited studies under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Select a cropped preview to see the full figure.</p>
+<div id="research"><h3 class="compare-heading">Which aircraft fits the route?</h3>
+<div class="project-details research-layout">
+<section id="comparison" aria-label="Compare three aircraft designs">
+<div class="fleet-note">
+<span class="fleet-hint">Hover or drag any aircraft to inspect its 3D model</span>
+<div class="fleet-tools">
+<div class="fleet-toggle" role="group" aria-label="Aircraft view mode"><button type="button" data-fleet-mode="photo" aria-pressed="true">Photos</button><button type="button" data-fleet-mode="model" aria-pressed="false">3D models</button></div>
+<details><summary>Photo credits</summary><div>AeroLift prototype · Team photography.<br><a href="https://commons.wikimedia.org/wiki/File:USGS_Team_Flies_Drones_for_Oregon_BLM_Forestry_Research_(14777817971).jpg" target="_blank" rel="noopener">USGS fixed-wing survey UAV</a> (example platform) · Bureau of Land Management Oregon and Washington · Public domain<br><a href="https://commons.wikimedia.org/wiki/File:Skydio_X10_in_flight.jpg" target="_blank" rel="noopener">Skydio X10</a> (example platform) · Alexander Kubitza / U.S. Navy · Public domain<br>External aircraft pair with simplified schematic 3D models for principle comparison.</div></details>
+</div>
+</div>
+<div class="fleet">
+<button type="button" aria-pressed="false"><span class="airframe"><img loading="lazy" src="assets/fixed-survey.jpg" alt="Civilian fixed-wing mapping drone example"><canvas aria-hidden="true"></canvas><span class="airframe-badge" aria-hidden="true"><i class="badge-dot"></i><span class="badge-label">3D</span></span></span><span class="airframe-title">Fixed-wing drone</span><span class="airframe-sub">Maps broad areas in forward flight</span></button>
+<button type="button" aria-pressed="false"><span class="airframe"><img loading="lazy" src="assets/skydio-x10.jpg" alt="Skydio X10 camera multirotor in flight"><canvas aria-hidden="true"></canvas><span class="airframe-badge" aria-hidden="true"><i class="badge-dot"></i><span class="badge-label">3D</span></span></span><span class="airframe-title">Camera multirotor</span><span class="airframe-sub">Hovers for close-up images</span></button>
+<button type="button" data-platform="aerolift" aria-pressed="true"><span class="airframe"><img loading="lazy" src="assets/aerolift-outdoor.jpg" alt="AeroLift Magnus-effect experimental prototype"><canvas aria-hidden="true"></canvas><span class="airframe-badge" aria-hidden="true"><i class="badge-dot"></i><span class="badge-label">3D</span></span></span><span class="airframe-title">AeroLift</span><span class="airframe-sub">Designed for slow passes along a structure</span></button>
+</div>
+</section>
+</div></div></section>
+<section id="innovation" aria-label="Innovation">
+<div id="principle" class="lab">
+<div class="physics-copy">
+<span class="eyebrow">Our mission</span>
+<h2>Rethinking <em>lift.</em></h2>
+<p>We develop Magnus-effect flight technology to make low-speed inspections reliable and affordable.</p>
+</div>
+<div class="lift-intro">
+<div><span class="eyebrow">Innovation &nbsp; 01 / 02</span><h3>Adjustable Magnus lift</h3></div>
+<p>One motor spins both rotors. A second drives the propeller. Can we adjust lift during a slow pass by changing rotor speed alone?</p>
+</div>
+<div class="physics-media">
+  <div id="physics-flow">
+<div class="wind"><canvas id="flow" aria-label="Illustration of airflow around a cylinder"></canvas>
+<button id="motion" class="transport" aria-label="Pause airflow"></button></div>
+<div class="dial-control">
+<label for="rpm">Cylinder spin</label><output for="rpm" id="result">Upward force</output>
+<input type="range" min="-100" max="100" value="64" id="rpm" aria-label="Spin direction and speed">
+<div class="presets"><button data-rpm="-65">Reverse</button><button data-rpm="0">Stop</button><button data-rpm="65">Forward</button></div>
+</div>
+  </div>
+<video id="physics-video" src="assets/principle.mp4" poster="assets/principle.jpg" aria-label="AeroLift demonstration" controls playsinline muted loop preload="metadata"></video>
+  </div>
+<p class="physics-caption">Reverse the cylinder’s spin to see the force change direction. Our prototype uses flat Magnus blades. We still need to measure their lift at different speeds.</p>
+</div>
+<section class="journey" aria-label="Interactive assembly">
+<div id="prototype" aria-hidden="true"></div>
+<div id="parts" aria-hidden="true"></div>
+<div class="showcase" data-model>
+<div class="story">
+<span class="eyebrow">Innovation &nbsp; 02 / 02</span><div class="hero-kicker">Modular twin rotors</div>
+<h1 aria-label="AeroLift"><span>Aero</span><em>Lift</em></h1>
+<p>A shared shaft keeps both rotors in sync. Each Magnus blade can be replaced individually while the drive stays in place.</p>
+<dl class="specs"><div><dt>Shared shaft</dt><dd>01</dd></div><div><dt>Magnus rotors</dt><dd>02</dd></div><div><dt>CAD parts</dt><dd>40</dd></div></dl>
+<section class="prototype-gallery" aria-labelledby="build-heading">
+<h2 id="build-heading">The prototype</h2>
+<div class="prototype-strip">
+<figure data-media="aircraft" tabindex="0" role="button" aria-label="Inspect full assembly"><canvas aria-hidden="true"></canvas><figcaption>Full assembly</figcaption></figure>
+<figure data-media="rotor" tabindex="0" role="button" aria-label="Inspect rotor and end plate"><canvas aria-hidden="true"></canvas><figcaption>Rotor &amp; end plate</figcaption></figure>
+<figure data-media="drive" tabindex="0" role="button" aria-label="Inspect motor and propeller"><canvas aria-hidden="true"></canvas><figcaption>Motor &amp; propeller</figcaption></figure>
+</div>
+</section>
+<div class="hero-actions"><a href="#parts" class="hero-btn primary" data-hero-explore>Explore assembly <span>↓</span></a><a href="#validation" class="hero-btn ghost">Watch flight test <span>▷</span></a></div>
+</div>
+<div class="exhibit">
+<div class="model-viewport" tabindex="0" role="region" aria-label="Drag to rotate the aircraft in 3D or scroll to explore chapters. Use arrow keys to change chapters."></div>
+<button class="pin" data-step="2" aria-label="Explore rotors"></button>
+<button class="pin" data-step="3" aria-label="Explore frame"></button>
+<button class="pin" data-step="4" aria-label="Explore propeller"></button>
+<div class="model-status" role="status">Loading model…</div><div class="part-caption" aria-hidden="true"></div>
+</div>
+<nav class="rail" aria-label="Assembly chapters">
+<button data-chapter="0" aria-label="Full aircraft"><span>Full aircraft</span></button><button data-chapter="1" aria-label="Exploded assembly"><span>Assembly</span></button><button data-chapter="2" aria-label="Twin rotors"><span>Rotors</span></button><button data-chapter="3" aria-label="Structural frame"><span>Frame</span></button><button data-chapter="4" aria-label="Forward propulsion"><span>Propeller</span></button><button data-chapter="5" aria-label="X-Ray view"><span>X-Ray</span></button>
+</nav>
+</div></section>
+</section>
+<section id="validation" aria-labelledby="validation-title">
+<div id="takeoff">
+<div class="v2-head">
+<span class="eyebrow">Validation</span>
+<h2 id="validation-title">From CAD to <em>takeoff.</em></h2><p>We turn scientific curiosity into engineering experiments.</p>
+</div>
+<div class="evidence">
+<article>
+<div class="film">
+<div class="film-preview" aria-hidden="true">
+<svg viewBox="0 0 1500 660" preserveAspectRatio="xMidYMid slice">
+<path fill="#27282e" d="M0 332l105-38 68 14 190 79 148-56 66 17 82-21 134 42 170-46 109 11 212-70 90 21 126-67v442H0Z"/>
+<path fill="#1e1f24" d="M0 308l219 59 64-8 188 47 199-40 132 34 293-60 124 15 281-52v357H0Z"/>
+<path fill="#16171b" d="M0 356l113 7 186 41 118-8 176 39 228-25 103 12 335-57 92 9 149-32v318H0Z"/>
+<path fill="#101114" d="M0 417l271 16 105-5 331 27 487-25 306-39v269H0Z"/>
+<path fill="#09090b" d="M0 467h1500v193H0Z"/>
+<path fill="#18191d" d="M850 467h100l525 193H320Z"/>
+<path stroke="#a1a1a6" opacity=".45" stroke-width="3" stroke-dasharray="22 16" d="M900 476v184"/>
+</svg>
+<canvas></canvas>
+</div>
+<video muted playsinline controls preload="metadata" aria-label="AeroLift outdoor flight test" hidden></video>
+
+</div>
+
+<div class="film-title">
+<span>Video preview · Illustration</span>
+<h3>Flight performance</h3>
+<p class="test-scope">The prototype lifted off outdoors. Next, we’ll compare image coverage against a multirotor on the same seawall route.</p>
+</div>
+<div class="sample">
+<small>Prototype specifications</small>
+<dl><div><dt>Aircraft mass</dt><dd>650 <b>g</b></dd></div><div><dt>Rotor speed</dt><dd>2,200 <b>RPM</b></dd></div></dl>
+</div>
+</article>
+<article>
+<div class="hardware">
+<button type="button" class="inspect" aria-label="Enlarge selected prototype photo">
+<img id="detail-photo" src="assets/rotor-final.png" alt="Rotor and end plate"><span aria-hidden="true">⤢</span>
+</button>
+<div class="hardware-switch" role="group" aria-label="Prototype photos">
+<button data-photo="rotor" aria-pressed="true">Rotor</button><button data-photo="drive" aria-pressed="false">Drive</button><button data-photo="aircraft" aria-pressed="false">Assembly</button>
+</div>
+</div>
+<div class="evidence-copy">
+<span>Prototype photos</span>
+<h3>Modular design</h3>
+<p>If one Magnus blade breaks, we can replace it and keep the shaft, end plates and drive. That leaves fewer parts to discard.</p>
+</div>
+<div class="sample">
+<small>Team estimates per Magnus blade</small>
+<dl><div><dt>Replacement time</dt><dd>≈5 <b>min</b></dd></div><div><dt>Blade material cost</dt><dd>≈50 <b>CNY</b></dd></div></dl>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section id="business" aria-label="Business">
+<section id="flight" data-model>
+<div class="model-viewport" role="img" aria-label="Flight past a seawall, a bridge and offshore wind turbines"></div>
+<p class="mission-tag">Applications <i></i> Concept simulation</p>
+<div class="flight-copy">
+<p class="buyer">Coastal survey firms</p>
+<h2>Seawalls</h2>
+<p class="narration">Seawalls protect coastal communities. We want crews to spot damage along every joint without returning to fill gaps in the images.</p>
+<a data-fact="0" href="https://www.kystverket.no/nyheter/2024/dette-utrettet-kystverket-i-2024/" target="_blank" rel="noopener"><strong id="assets-surveyed">601</strong><span>Breakwaters surveyed in Norway<br><small>Kystverket · 2024 ↗</small></span></a>
+<a hidden data-fact="1" href="https://www.brukon.no/" target="_blank" rel="noopener"><span>How inspectors use drones and boats<br><small>BruKon · Norwegian industry example ↗</small></span></a>
+<a hidden data-fact="2" href="#validation"><span>What has flown so far?<br><small>See the outdoor prototype test ↑</small></span></a>
+<p class="model-status" role="status"></p></div>
+<div class="flight-cams" role="group" aria-label="Flight camera angle"><button type="button" data-cam="chase" aria-pressed="true">Track</button><button type="button" data-cam="wingtip" aria-pressed="false">Wingtip</button><button type="button" data-cam="orbit" aria-pressed="false">Orbit</button><button type="button" data-cam="top" aria-pressed="false">Top</button></div>
+<div class="deck">
+<button class="transport flight-play" aria-label="Play flight"></button>
+<div class="sequence">
+<input type="range" step="0.01" min="0" class="flight-progress" aria-label="Flight timeline" max="27" value="0">
+<div class="stops"><button data-time="0" aria-pressed="true">Seawalls</button><button data-time="9">Bridges</button><button data-time="18">Offshore wind</button></div>
+</div></div>
+<div class="goals">
+<span>Design goals</span>
+<div><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M20 3 35 9v10q0 12-15 18Q5 31 5 19V9Z"/><path class="layer" d="m13 20 5 5 10-11"/></svg>Safer inspections</div>
+<div><svg aria-hidden="true" viewBox="0 0 40 40"><rect x="4" y="7" width="22" height="19" rx="3"/><rect class="layer" x="14" y="14" width="22" height="19" rx="3"/></svg>Consistent coverage</div>
+<div><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M7 32Q-1 10 34 5Q38 34 13 32"/><path class="layer" d="M4 36 28 12M15 25v-9m4 5h9"/></svg>Less material waste</div>
+<a href="#economics" aria-label="View market and economics">Business ↓</a>
+</div>
+</section>
+
+<section id="economics" aria-labelledby="econ-title">
+<div class="econ-heading">
+<div><span class="eyebrow">Market &amp; business model</span><h2 id="econ-title">From trials <em>to scale.</em></h2></div>
+<p>Our first offer is a paid flight comparison for a coastal inspection firm. We’ll deliver overlapping images and a report on missed sections, usable frames and repeat passes.</p>
+</div>
+<div class="charts">
+<article>
+<div class="b-head"><h3>Market opportunity</h3>
+<div class="b-switch" role="group" aria-label="Market view"><button data-market="growth" aria-pressed="true">Growth</button><button data-market="scope" aria-pressed="false">Our reach</button></div></div>
+<div id="growth">
+<div class="growth-head"><strong>14.9%</strong><span>Forecast CAGR · 2026–35<br>Global drone inspection &amp; monitoring</span></div>
+<div class="plot">
+<svg viewBox="0 0 540 173" role="img" aria-label="Global industry revenue in USD billions. 2025 estimate 11.50, 2026 forecast 12.99, 2035 forecast 46.29.">
+<defs><linearGradient id="sea-fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0786db" stop-opacity=".3"/><stop offset="1" stop-color="#0fa4db" stop-opacity=".025"/></linearGradient></defs>
+<g class="gridlines"><path d="M22 35H516M22 84H516M22 133H516"/></g>
+<path class="sea-area" fill="url(#sea-fill)"/>
+<path class="sea-line" fill="none" stroke="#0778c4" stroke-width="3.4" stroke-dasharray="7 5"/>
+<g class="dots"></g>
+<g class="labels"><text x="21" y="86">$11.50B</text><text x="516" y="20" text-anchor="end">$46.29B</text></g>
+<g class="years"><text x="21" y="159">2025</text><text x="269" y="159" text-anchor="middle">2030</text><text x="516" y="159" text-anchor="end">2035</text></g>
+</svg><output id="point-info" hidden></output>
+</div>
+<p class="chart-note"><a href="https://www.gminsights.com/industry-analysis/drone-inspection-and-monitoring-market" target="_blank" rel="noopener">Global Market Insights ↗</a> · Global forecast. Values for 2027–34 are interpolated.</p>
+</div>
+<div id="scope" hidden>
+<div class="scope-view">
+<svg viewBox="0 0 200 200" aria-label="Nested markets. Geographic scope only." role="img">
+<circle cx="100" cy="100" r="98" fill="#dff0fb"/><circle cx="100" cy="121" r="73" fill="#9fd6f6"/><circle cx="100" cy="143" r="45" fill="#075eab"/>
+<text x="100" y="33">TAM</text><text x="100" y="79">SAM</text><text x="100" y="149" fill="white">SOM</text>
+</svg>
+<dl><dt>Global applications</dt><dd>Low-speed aerial surveys of linear infrastructure.</dd>
+<dt>European coastal routes</dt><dd>Accessible seawalls and bridge spans suited to the aircraft.</dd>
+<dt>Norway · Year one</dt><dd>Target of 5 paid trials × €2,000<br><strong>€10,000 in pilot revenue</strong></dd></dl>
+</div>
+<p class="chart-note">Circles show scope only. TAM and SAM remain unquantified. Trial revenue is a target.</p>
+</div>
+</article>
+<article>
+<div class="b-head"><h3>Unit economics</h3>
+<div class="b-switch" role="group" aria-label="Revenue model"><button data-unit="0" aria-pressed="true">Paid trial</button><button data-unit="1" aria-pressed="false">License</button></div></div>
+<div class="unit-figure">
+<div class="ring"><svg viewBox="0 0 220 220" role="img" aria-label="Estimated revenue split"></svg><div><strong id="share">40%</strong><span id="slice-name">Gross margin</span><b id="profit">€800</b></div></div>
+<div class="costs"><h4 id="price">€2,000 <small>/ trial</small></h4><div id="legend"></div></div>
+</div>
+<p class="chart-note">Team projections in EUR. Gross profit excludes R&amp;D and overhead. Select a segment to see its share of revenue.</p>
+</article>
+</div>
+<div class="steps" role="group" aria-label="Commercial roadmap">
+<button aria-pressed="true" data-stage="0"><small>01</small><b>Paid trials</b><span>€2,000 / trial</span></button>
+<button aria-pressed="false" data-stage="1"><small>02</small><b>Licensing</b><span>€500 / aircraft</span></button>
+<button aria-pressed="false" data-stage="2"><small>03</small><b>Blades &amp; service</b><span>Replacement parts</span></button>
+</div>
+<p id="stage-copy" aria-live="polite">Agree on image quality with an inspection firm, then fly the same seawall route as its multirotor.</p>
+</section>
+</section>
+<section id="about" aria-labelledby="film-name">
+  <svg class="wake" viewBox="0 0 1440 640" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="current"><stop stop-color="#58d1ed"/><stop offset=".5" stop-color="#1d79ad"/><stop offset="1" stop-color="#87deff"/></linearGradient></defs>
+    <g fill="none" stroke="url(#current)" stroke-width="1"></g>
+  </svg>
+  <div class="film-intro">
+    <span class="eyebrow">Conrad Challenge &nbsp; 2026–2027</span>
+    <h2 id="film-name">Our <em>Story.</em></h2>
+    <p>From a scientific question to a working aircraft.</p>
+  </div>
+  <div class="cinema">
+    <div class="pitch-frame">
+      <button id="pitch-play" type="button" aria-label="Play the test video on Bilibili">
+        <img src="assets/principle.jpg" loading="lazy" alt="AeroLift twin rotors against the sky">
+        <span class="play-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 5 Q9 2 12 4 L28 14 Q31 16 28 18 L12 28 Q9 30 9 27 Z" fill="currentColor"/></svg></span>
+        <span class="pitch-brand">AeroLift</span>
+        <span class="pitch-type">Test video &nbsp; / &nbsp; Bilibili</span>
+      </button>
+      <div id="pitch-player" hidden></div>
+    </div>
+    <div class="pitch-links">
+      <a id="pitch-direct" href="https://www.bilibili.com/video/BV1BK411L7DJ/" target="_blank" rel="noopener">Open on Bilibili ↗</a>
+      <button type="button" id="pitch-close" hidden>Close player ×</button>
+      <a href="#team">Meet the team ↓</a>
+    </div>
+  </div>
+</section>
+
+<section id="team" aria-labelledby="team-title">
+  <div class="page-heading">
+    <h2 id="team-title">Meet the team.</h2>
+    <p class="team-intro">We innovate through scientific curiosity, validate ideas through engineering, and design for real-world needs.</p>
+    <ul class="principles" aria-label="Our values">
+      <li>
+        <svg viewBox="0 0 80 80" aria-hidden="true">
+          <g class="circulate"><circle cx="40" cy="40" r="13"/><path d="M40 19a21 21 0 0 1 21 21l4-5m-4 5-5-4M40 61a21 21 0 0 1-21-21l-4 5m4-5 5 4"/><path class="bright" d="M40 33v14m-7-7h14"/></g>
+          <path class="flow-lines bright" d="M3 29C20 29 15 10 40 10S62 29 77 29M3 51C20 51 15 70 40 70S62 51 77 51"/>
+        </svg>
+        <span>Scientific curiosity</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 80 80" aria-hidden="true">
+          <g class="gear"><path d="M34 7h12l2 8 5 2 7-4 8 8-5 7 2 5 8 2v11l-8 2-2 5 4 7-8 8-7-5-5 2-2 8H34l-2-8-5-2-7 4-8-8 5-7-2-5-8-2V34l8-2 2-5-4-7 8-8 7 5 5-2Z"/><circle class="bright" cx="40" cy="40" r="17" stroke-dasharray="22 4.7"/><circle cx="40" cy="40" r="8"/></g>
+        </svg>
+        <span>Engineering practice</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 80 80" aria-hidden="true">
+          <circle cx="40" cy="40" r="30"/><ellipse class="meridian" cx="40" cy="40" rx="15" ry="30"/>
+          <path d="M10 40H70M16 22Q40 33 64 22M16 58Q40 47 64 58"/>
+          <path class="globe-route bright" d="M12 52Q23 3 68 29"/><circle class="dot" cx="12" cy="52" r="4"/><circle class="dot" cx="68" cy="29" r="4"/>
+        </svg>
+        <span>Real-world needs</span>
+      </li>
+    </ul>
+  </div>
+<div class="portraits">
+<article class="portrait">
+  <div class="portrait-art"><img src="team/anders.jpg" alt="Portrait of Anders"></div>
+  <div class="portrait-text">
+    <h3>Anders</h3>
+    <div id="bio-anders" class="biography">
+      <strong>Team Leader &amp; Technical Coordinator</strong>
+      <ul class="role-list">
+        <li>Assign tasks, manage the project schedule, and coordinate technical work across the team.</li>
+        <li>Proposed work: develop computational tools to calculate forces and model aircraft motion.</li>
+        <li>Lead the onstage presentation and Q&amp;A session.</li>
+      </ul>
+    </div>
+  </div>
+</article>
+<article class="portrait">
+  <div class="portrait-art"><img src="team/eleven.jpg" alt="Portrait of Eleven"></div>
+  <div class="portrait-text">
+    <h3>Eleven</h3>
+    <div id="bio-eleven" class="biography"><div><strong>Prototype Development and Testing Engineer</strong><ul class="role-list"><li>Mechanical design</li><li>Prototype fabrication and assembly</li><li>Flight test</li><li>Production of project demo video</li></ul></div></div>
+  </div>
+</article>
+<article class="portrait">
+  <div class="portrait-art"><img src="team/mark.jpg" alt="Portrait of Mark"></div>
+  <div class="portrait-text">
+    <h3>Mark</h3>
+    <div id="bio-mark" class="biography"><div><strong>Theoretical Modeling &amp; Website Development</strong><ul class="role-list"><li>Contribute to early-stage theoretical modeling of the Magnus-effect aircraft.</li><li>Design and develop the AeroLift competition website.</li><li>Integrate an interactive 3D aircraft viewer and an animated flight demonstration into the website.</li></ul></div></div>
+  </div>
+</article>
+</div>
+<div id="contact" class="contact-card" aria-labelledby="contact-title">
+  <div class="contact-copy">
+    <span class="outlook-kicker">Contact</span>
+    <h2 id="contact-title">Get in touch</h2>
+    <p>Questions from judges, aerospace partners, or fellow builders? Reach the AeroLift team directly.</p>
+  </div>
+  <div class="contact-actions">
+    <a class="contact-mail" href="mailto:ajronnes@gmail.com">ajronnes@gmail.com</a>
+    <div class="contact-buttons">
+      <a class="hero-btn primary" href="mailto:ajronnes@gmail.com">Send email <span>↗</span></a>
+      <button type="button" class="hero-btn ghost" data-copy-email>Copy email</button>
+    </div>
+  </div>
+</div>
+</section>
+</main><script src="vendor/gsap.min.js"></script><script src="vendor/ScrollTrigger.min.js"></script><script src="assets/airframe-v6.js"></script><script defer src="coastal-scene.js"></script><script defer src="missions.js"></script><script defer src="flight.js"></script><script defer src="business.js"></script><script defer src="viewer.js"></script>
+<footer class="shell"><span class="footer-brand">AeroLift · V4</span><nav class="footer-nav" aria-label="Footer navigation"><a href="#background">Background</a><a href="#innovation">Innovation</a><a href="#validation">Validation</a><a href="#business">Business</a><a href="#about">Our Story</a><a href="#team">Team</a><a href="#contact">Contact</a></nav><a class="footer-top" href="#top">Back to top ↑</a></footer>
+<div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Hardware close-up"><div class="lightbox-card"><button type="button" class="lightbox-close" aria-label="Close close-up">×</button><button type="button" class="lightbox-nav prev" aria-label="Previous photo">‹</button><button type="button" class="lightbox-nav next" aria-label="Next photo">›</button><img src="" alt=""><div class="lightbox-meta"><p class="lightbox-caption"></p><span class="lightbox-count"></span></div></div></div>
+<script src="assets/media.js"></script><script defer src="site.js"></script><script defer src="v4.js"></script></body></html>

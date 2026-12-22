@@ -1,0 +1,246 @@
+/* Shared type and spacing for the coastal edition. */
+.home-page {
+  --section-space: clamp(52px, 6vw, 96px);
+  --heading-gap: clamp(26px, 3vw, 44px);
+  --gutter: clamp(16px, 1.8vw, 26px);
+  --radius: clamp(17px, 1.6vw, 24px);
+  --surface: #f2f6f9;
+  --text: #102333;
+  --muted: #506171;
+  --subtle: #627282;
+  --link: #096ba5;
+}
+.home-page .shell { width: min(1260px, 90%); }
+.home-page .bar { min-height: 66px; }
+html { scroll-padding-top: var(--nav-height); }
+#parts { top: 0; scroll-margin-top: 0; }
+header.over-photo {
+  background: transparent;
+  backdrop-filter: none;
+  border-color: transparent;
+}
+header.over-photo :is(.brand, nav a, nav a[aria-current]) { color: white; }
+header.over-photo .nav-indicator { background: white; }
+header.over-photo .launch { background: white; color: #123854; }
+.coast {
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  margin-top: calc(-1 * var(--nav-height));
+  padding-top: max(calc(var(--nav-height) + 18px), 15svh);
+  text-shadow: 0 2px 16px rgba(0, 30, 60, .28);
+  color: white;
+}
+.coast img, .coast::after {
+  position: absolute;
+  top: 0;
+  left: calc(50% - 50vw);
+  width: 100vw;
+  height: 100%;
+  z-index: -2;
+  object-fit: cover;
+  object-position: 50% 8%;
+}
+.coast::after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(#00254366, transparent 22%),
+              linear-gradient(110deg, #002d5499, #002d5440 40%, transparent 66%);
+}
+.coast h1 {
+  margin: 0;
+  font: 700 min(15vw, 24svh)/.96 "Segoe UI", sans-serif;
+  letter-spacing: -.07em;
+}
+.coast p {
+  margin: 12px 0 0;
+  max-width: 16em;
+  font: 500 clamp(22px, min(2.85vw, 4.8svh), 50px)/1.2 "Segoe UI", sans-serif;
+  text-shadow: 0 1px 5px #0326438c, 0 2px 18px #00254366;
+  text-wrap: balance;
+  letter-spacing: -.025em;
+  color: white;
+}
+@media (max-aspect-ratio: 1/1) {
+  .coast { display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 10svh; }
+  .coast img { object-position: 54% center; }
+  .coast::after { background: linear-gradient(#00254399, transparent 23% 44%, #001b36e6); }
+  .coast h1 { font-size: 25vw; }
+  .coast p { font-size: clamp(21px, 6.1vw, 42px); }
+}
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gutter);
+}
+.field-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 6px 24px #10243908;
+}
+.paper-image {
+  display: block;
+  aspect-ratio: 1.92;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.paper-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.bridge-image img { width: 208%; height: auto; transform: translate(-50.2%, -13%); }
+.field-copy {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(18px, 2vw, 28px);
+  gap: 14px;
+}
+.field-copy h3 { font-size: clamp(22px, 2vw, 28px); letter-spacing: -.04em; line-height: 1.14; }
+.field-copy p { text-wrap: pretty; font-size: clamp(16px, 1.25vw, 18px); line-height: 1.5; color: #475869; }
+.field-copy .hypothesis { color: #075e91; font-weight: 600; margin-top: auto; }
+.field-copy a, .figure-credit a { color: #08659f; text-underline-offset: 3px; }
+.paper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  justify-content: space-between;
+  border-top: 1px solid #d9e3ea;
+  padding-top: 16px;
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.paper:hover { text-decoration: underline; }
+.paper small { font-size: 13px; font-weight: 400; color: #586879; }
+.figure-credit { font-size: 13px; color: #596977; margin-top: 16px; }
+
+#background, #research, #principle, #team, #takeoff {
+  padding-block: var(--section-space);
+}
+#background .bg-head, #principle .physics-copy, #team .page-heading {
+  display: block;
+  text-align: center;
+  margin: 0 0 var(--heading-gap);
+  padding: 0;
+}
+#bg-heading, #principle h2, #team-title, #takeoff h2 {
+  font-size: clamp(36px, 4.9vw, 72px);
+  line-height: 1.07;
+  letter-spacing: -.05em;
+  font-weight: 600;
+  margin: 0;
+  text-wrap: balance;
+}
+#bg-heading em, #principle h2 em { color: var(--link); }
+#background .bg-lead, #principle p {
+  max-width: 72ch;
+  margin: 18px auto 0;
+  font-size: clamp(16px, 1.35vw, 20px);
+  line-height: 1.55;
+  text-wrap: balance;
+}
+#principle .physics-note { margin-top: 8px; font-size: clamp(15px, 1.15vw, 17px); }
+.figure-credit { text-align: center; }
+
+.field-grid, .fleet, .portraits { gap: var(--gutter); }
+.portrait, .film, .airframe, .airframe::after, .contact-card {
+  border-radius: var(--radius);
+}
+#team .portraits .portrait { opacity: 1; }
+#team .biography strong { color: var(--link); font-weight: 600; }
+#team .portrait-text { padding: clamp(20px, 2vw, 30px); }
+#team .role-list { font-size: 15px; text-wrap: pretty; }
+#team .contact-card { margin-top: var(--heading-gap); }
+#research { padding-block: calc(var(--section-space) * .76); }
+.fleet-note, .fleet-note summary, .airframe-sub { color: var(--muted); }
+.fleet button { color: var(--text); padding-bottom: 12px; }
+.fleet button[aria-pressed=true] { border-color: var(--link); color: var(--link); }
+#principle { display: block; }
+.physics-media {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gutter);
+  align-items: center;
+}
+#physics-video { width: 100%; aspect-ratio: 16/9; border-radius: var(--radius); background: #111; }
+.physics-media .dial-control { margin: 12px auto 0; width: 88%; }
+#takeoff { padding-bottom: calc(var(--section-space) * .65); }
+#takeoff .film-title { max-width: 34%; }
+#takeoff .test-scope { margin-top: 16px; }
+@media (min-width: 901px) {
+  #flight h2 { font-size: clamp(48px, 4.9vw, 76px); }
+  .flight-copy { max-width: min(36%, 480px); }
+  .biography strong { min-height: 2.76em; }
+}
+@media (max-width: 900px) {
+  .home-page .shell { width: 92%; }
+  .field-copy { padding: 20px; }
+  .paper { flex-direction: column; }
+  .home-page .bar nav { gap: 9px; }
+  .home-page .bar nav a { font-size: 12px; }
+}
+@media (max-width: 760px) {
+  .home-page .shell { width: min(90%, 580px); }
+  .home-page .bar { width: 92%; min-height: 84px; flex-wrap: wrap; gap: 4px; }
+  .home-page .bar nav { order: 3; width: 100%; justify-content: space-between; gap: 0; }
+  .home-page .bar nav a { font-size: clamp(10px, 3vw, 13px); padding-inline: 0; }
+  .field-grid, .physics-media { grid-template-columns: 1fr; gap: 24px; }
+  .fleet-note { justify-content: center; }
+  .fleet-tools { gap: 8px; }
+  .fleet-note details:not([open]) { width: auto; }
+  .fleet-toggle button { padding-inline: 10px; }
+  .fleet { grid-template-columns: 1fr; gap: 24px; }
+  .fleet button .airframe { aspect-ratio: 1.95; margin-bottom: 12px; }
+  .fleet .airframe-title { font-size: 19px; }
+  .fleet .airframe-sub { font-size: 14px; }
+  #takeoff { flex-direction: column; gap: 26px; text-align: center; align-items: center; }
+  #takeoff .film-title, #takeoff .test-scope { max-width: 100%; }
+  #takeoff .film { width: 100%; }
+  #team .portraits { max-width: none; }
+  #team .portrait-art { aspect-ratio: 1.12; }
+  #team .contact-card { padding: 24px 20px; }
+  .contact-buttons .hero-btn { display: inline-flex; }
+
+}
+
+/* Build links land on the last pinned assembly chapter. */
+#prototype { position: absolute; inset: 0 auto auto 0; padding: 0; box-shadow: none; }
+.exhibit .model-viewport canvas { width: 100%; height: 100%; }
+.prototype-gallery { display: none; pointer-events: auto; }
+.xray-mode .prototype-gallery {
+  display: block;
+  margin-top: clamp(16px, 3vh, 32px);
+  border-top: 1px solid #dce3e9;
+  padding-top: clamp(12px, 2vh, 22px);
+}
+.prototype-gallery h2 { margin: 0 0 12px; font-size: 20px; letter-spacing: -.03em; }
+.prototype-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.prototype-strip figure { cursor: zoom-in; text-align: center; }
+.prototype-strip :is(img,canvas) {
+  display: block;
+  width: 100%;
+  height: clamp(68px, 12svh, 136px);
+  object-fit: contain;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid #dce3e9;
+  background: white;
+}
+.prototype-strip figure:is(:hover,:focus-visible) img { border-color: var(--link); }
+.prototype-strip figcaption { margin-top: 6px; font: 500 13px/1.3 "Segoe UI", sans-serif; color: var(--muted); }
+.xray-mode .story { padding-bottom: 0; }
+.xray-mode .story h1 { font-size: clamp(58px, min(7vw, 11svh), 110px); margin: 10px 0 14px; }
+.xray-mode .specs { margin-top: 18px; }
+@media (max-width: 759px), (max-height: 660px) {
+  .xray-mode .story { padding-top: 0; min-height: 0; }
+  .xray-mode .story h1 { min-height: 0; font-size: clamp(32px, 6svh, 52px); margin: 5px 0; }
+  .xray-mode .story p { min-height: 0; font-size: 14px; line-height: 1.35; }
+  .xray-mode .specs { margin-top: 9px; }
+  .xray-mode .prototype-gallery { margin-top: 10px; padding-top: 8px; }
+  .prototype-gallery h2 { font-size: 16px; margin-bottom: 6px; }
+  .prototype-strip :is(img,canvas) { height: clamp(48px, 9svh, 82px); padding: 4px; }
+  .prototype-strip figcaption { font-size: 11px; }
+}

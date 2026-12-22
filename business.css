@@ -1,0 +1,187 @@
+/* Coastal operations */
+#business {--deep:#10293b;--ocean:#0867b2;--aqua:#71e7f5;--edge:#d6e2eb;--fine:#506477}
+#business [hidden] {display:none!important}
+#business button:focus-visible,#business input:focus-visible {outline:2px solid #1baacf;outline-offset:3px}
+#business #flight {height:clamp(630px,calc(100svh - var(--nav-height)),1080px);padding:0 max(5vw,50vw - 630px) 12vh;background:#031220;--pad:max(5vw,50vw - 630px)}
+#flight .model-viewport {mask-image: none}
+#business #flight:before {background:linear-gradient(90deg,#031321f7 0%,#061b2dc4 23%,transparent 60%),linear-gradient(0deg,#041524 0%,#041525fc 12%,#031322bf 22%,transparent 51%),linear-gradient(#051726a6,transparent 19%)}
+#flight .mission-tag,.buyer {font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.11em}
+#flight .mission-tag {position:absolute;top:5.4%;left:var(--pad);display:flex;align-items:center;gap:12px;color:#e1effa}
+.mission-tag i {width:27px;height:1px;background:#9ab8ce}
+#business .flight-cams {right:var(--pad);top:4%;background:#03162883}
+#business .flight-cams button:not([aria-pressed=true]) {color:#d7e7f3}
+#business .flight-copy {max-width:35%;margin-top:-3vh}
+.buyer {color:var(--aqua);margin-bottom:14px}
+#business #flight h2 {font-size:clamp(48px,min(5.45vw,9vh),92px);margin:0 0 18px;line-height:1;letter-spacing:-.055em;color:white}
+#business .narration {font-size:clamp(16px,1.36vw,21px);line-height:1.52;color:#e2edf5;max-width:36ch;min-height:4.56em}
+[data-fact] {display:flex;align-items:center;gap:16px;margin-top:clamp(16px,3vh,38px);font-size:15px;line-height:1.5;color:white;width:fit-content;text-decoration:none;min-height:52px}
+[data-fact] strong {font-size:clamp(38px,3.6vw,60px);font-weight:550;letter-spacing:-.045em;line-height:1}
+[data-fact] small {font-size:13px;color:var(--aqua)}
+[data-fact]:hover small {text-decoration:underline}
+#business #flight .deck {left:var(--pad);right:var(--pad);bottom:17%;gap:22px}
+#business .stops {grid-template-columns:repeat(3,1fr)}
+#business #flight .stops button {color:#b1c6d7;padding-top:8px;font-size:clamp(14px,1.2vw,18px)}
+#business #flight .stops button:before {display:block;top:-18px}
+#business #flight .stops button[aria-pressed=true] {color:var(--aqua)}
+#business #flight .stops button:hover {color:white}
+#business #flight .flight-progress::-webkit-slider-runnable-track {background:linear-gradient(to right,var(--aqua) var(--done,0%),#d6e9ff4f var(--done,0%))}
+#business #flight .flight-progress::-webkit-slider-thumb {background:var(--aqua)}
+.goals {position:absolute;bottom:0;left:var(--pad);right:var(--pad);height:13%;border-top:1px solid #bdd2e139;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.goals>span {font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#a4bcce}
+.goals div {display:flex;align-items:center;gap:10px;font-size:clamp(14px,1.23vw,18px);font-weight:500}
+.goals svg {width:38px;fill:none;stroke:#a8bdcf;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.goals .layer {stroke:var(--aqua);fill:#36b7da28}
+.goals a {font-size:14px;color:var(--aqua);text-decoration:none}
+.goals a:hover {text-decoration:underline}
+@keyframes engage {from {transform:translateX(5px)} to {transform:translateX(-3px)}}
+@media(prefers-reduced-motion:no-preference){.arrived .goals .layer {animation:engage 2.4s ease-in-out infinite alternate}}
+
+/* One commercial overview, with two independent charts. */
+#economics {display:flex;flex-direction:column;justify-content:center;min-height:min(1000px,calc(100svh - var(--nav-height)));padding:clamp(32px,5vh,66px) 0;gap:clamp(25px,4.5vh,60px);color:var(--deep)}
+.econ-heading,.charts {display:grid;grid-template-columns:1fr 1fr}
+.econ-heading {align-items:center}
+.econ-heading h2 {font-size:clamp(36px,4.25vw,66px);line-height:1.07;letter-spacing:-.055em;margin:0;font-weight:620}
+.econ-heading em {color:var(--ocean);font-style:normal}
+.econ-heading .eyebrow {margin-bottom:11px}
+.econ-heading p {padding-left:clamp(24px,3vw,48px);margin:0;font-size:clamp(15px,1.18vw,18px);color:var(--fine);line-height:1.55;max-width:63ch}
+.charts {border-top:1px solid var(--edge);padding-top:clamp(20px,3.6vh,38px)}
+.charts article {min-width:0;display:flex;flex-direction:column;gap:18px}
+.charts article:first-child {padding-right:clamp(24px,3vw,48px);border-right:1px solid var(--edge)}
+.charts article:last-child {padding-left:clamp(24px,3vw,48px)}
+.b-head,.b-switch,.growth-head,.unit-figure,.scope-view {display:flex;align-items:center}
+.b-head {justify-content:space-between;gap:8px}
+.b-head h3 {font-size:clamp(19px,1.72vw,26px);letter-spacing:-.035em;font-weight:620;margin:0}
+.b-switch {background:#edf3f7;border-radius:30px;padding:3px;flex:none}
+.b-switch button {border-radius:22px;font-weight:550;font-size:13px;padding:7px 14px;color:var(--fine)}
+.b-switch button[aria-pressed=true] {background:white;color:var(--ocean);box-shadow:0 1px 4px #0a38551c}
+.b-switch button:hover {color:var(--ocean)}
+#growth,#scope {flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.growth-head {gap:14px}
+.growth-head strong {font-size:clamp(30px,3.1vw,48px);font-weight:600;color:var(--ocean);line-height:1;letter-spacing:-.045em}
+.growth-head span {font-size:13px;line-height:1.4;color:var(--fine)}
+.plot {position:relative}
+.plot svg {width:100%;display:block;overflow:visible;max-height:22vh}
+.plot .labels {font-size:17px;fill:var(--deep);font-weight:650}
+.plot .years {font-size:14px;fill:var(--fine)}
+.gridlines {fill:none;stroke:#d8e3ea;stroke-dasharray:3 5}
+.dots circle {fill:white;stroke:#087fcd;stroke-width:2.4px}
+.dots circle:is(:first-of-type,:last-of-type,.selected,:focus) {fill:#0675c2;stroke-width:3px}
+#point-info {background:#09233a;color:white;padding:7px 10px;border-radius:7px;position:absolute;pointer-events:none;white-space:nowrap;font-size:12px;font-weight:500;z-index:1}
+.scope-view {gap:6%;flex:1}
+.scope-view svg {width:39%;flex:none;text-anchor:middle;font-weight:650;font-size:16px}
+.scope-view dl {font-size:14px;line-height:1.35;margin:0}
+.scope-view dt {font-weight:650}
+.scope-view dd {margin:2px 0 10px;color:var(--fine)}
+.scope-view strong,.chart-note a {color:var(--ocean)}
+.chart-note {font-size:13px;color:#556c7d;line-height:1.42;margin:0;min-height:2.84em}
+.chart-note a {text-underline-offset:3px}
+.unit-figure {flex:1;gap:5%;justify-content:space-between}
+.ring {width:43%;max-width:27vh;position:relative;aspect-ratio:1;flex:none}
+.ring svg {display:block;width:100%;cursor:pointer}
+.ring circle {transition:opacity .15s}
+.ring>div {position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;gap:3px}
+#share {font-size:clamp(28px,min(2.9vw,4.6vh),48px);font-weight:620;line-height:1.05;letter-spacing:-.05em}
+#slice-name {font-size:13px;color:var(--fine)}
+#profit {font-size:17px;color:var(--ocean);font-weight:600}
+.costs {flex:1}
+.costs h4 {font-size:clamp(21px,2vw,30px);font-weight:600;letter-spacing:-.035em;margin:0 0 10px}
+.costs h4 small {font-size:15px;letter-spacing:0;font-weight:400;color:var(--fine)}
+#legend button {display:flex;align-items:center;text-align:left;gap:9px;width:100%;padding:7px 0;font-size:clamp(13px,1.02vw,16px);color:var(--fine)}
+#legend button.hot,#legend button:first-child {color:var(--ocean);font-weight:620}
+#legend b {margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums}
+#legend i {height:10px;width:10px;flex:none;border-radius:3px}
+.steps {display:grid;grid-template-columns:repeat(3,1fr);position:relative;margin-top:6px}
+.steps:before {content:'';position:absolute;left:16.666%;right:16.666%;height:2px;top:15px;background:linear-gradient(90deg,#1075bf,#2daebf);transform-origin:left}
+.steps button {position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--deep)}
+.steps small {background:#e1f0fa;border-radius:50%;height:32px;width:32px;display:grid;place-items:center;color:#0668aa;margin-bottom:6px;box-shadow:0 0 0 5px white;font-size:13px;font-weight:650}
+.steps button[aria-pressed=true] small,.steps button:hover small {color:white;background:#0867b2;box-shadow:0 0 0 5px #d8edfd}
+.steps b {font-size:clamp(17px,1.4vw,22px);font-weight:620;letter-spacing:-.025em}
+.steps span,#stage-copy {font-size:15px;color:var(--fine)}
+.steps button[aria-pressed=true] b {color:var(--ocean)}
+#stage-copy {margin:-2vh auto 0;text-align:center;text-wrap:balance;line-height:1.45;min-height:1.45em}
+@keyframes sweep {from {clip-path:inset(-8% 100% -8% -3%)}to {clip-path:inset(-8% -4% -8% -3%)}}
+@keyframes rise {from {opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference) {
+  .arrived :is(.plot svg,.steps:before) {animation:sweep 1.25s ease both}
+  .arrived .steps button,.scope-view circle {animation:rise .6s ease both}
+  .arrived .steps button:nth-child(2),.scope-view circle:nth-child(2) {animation-delay:.25s}
+  .arrived .steps button:nth-child(3),.scope-view circle:nth-child(3) {animation-delay:.5s}
+}
+@media(max-width:1100px) {
+  .b-switch button {font-size:12px;padding:6px 9px}
+  .charts article {gap:14px}
+  .goals>span {display:none}
+  #legend button {gap:6px;padding:5px 0}
+  .scope-view dl {font-size:13px}
+}
+@media(max-width:960px) {
+  .b-head {align-items:flex-start;flex-direction:column}
+  .goals div {gap:5px}
+  #business .flight-copy {max-width:42%}
+  .scope-view svg {width:33%}
+  .market-layout {gap:20px}
+  .ring {width:40%}
+  #slice-name {font-size:11px}
+}
+@media(max-width:760px) {
+  #business #flight {height:clamp(696px,calc(100svh - var(--nav-height)),940px);align-items:flex-start;padding-top:24px}
+  #business #flight:before {background:linear-gradient(#021321 0%,#031521e0 22%,transparent 43%,transparent 58%,#031321fa 80%,#031321)}
+  #business #flight .model-viewport {inset:16% 0 auto;height:62%}
+  #business .flight-copy {margin-top:34px;max-width:100%;width:100%}
+  #flight .mission-tag {top:22px;font-size:10px}
+  #flight .buyer {font-size:10px;margin-bottom:6px}
+  #business #flight h2 {font-size:clamp(34px,9.8vw,48px);margin-bottom:8px}
+  #business .narration {font-size:14px;line-height:1.38;max-width:47ch;min-height:0}
+  [data-fact] {min-height:34px;font-size:12px;margin-top:10px;line-height:1.25;gap:10px}
+  [data-fact] strong {font-size:29px}
+  [data-fact] small {font-size:11px}
+  #business #flight .deck {bottom:16%;gap:12px}
+  #business #flight .stops button {font-size:12px}
+  #business #flight .flight-cams {top:auto;bottom:26%;left:50%;right:auto;transform:translateX(-50%);width:max-content}
+  #business .goals {height:14%;gap:5px;align-items:flex-start;justify-content:space-evenly;padding-top:14px}
+  .goals div {flex:1;text-align:center;flex-direction:column;font-size:12px;line-height:1.24;text-wrap:balance}
+  .goals svg {width:30px}
+  .goals a {display:none}
+  #economics {gap:26px;padding-block:44px}
+  .charts,.econ-heading {grid-template-columns:1fr;gap:20px}
+  .econ-heading p {padding:0}
+  .charts article:first-child,.charts article:last-child {border:none;padding:0;gap:17px}
+  .charts article:last-child {border-top:1px solid var(--edge);padding-top:22px}
+  .b-head {flex-direction:row;align-items:center;flex-wrap:wrap}
+  .b-head h3 {font-size:18px}
+  .b-switch button {font-size:11.5px;padding:6px 9px}
+  .plot svg {max-height:none}
+  .plot .labels {font-size:20px}
+  .plot .years {font-size:17px}
+  .growth-head span,.chart-note {font-size:12px}
+  .unit-figure {gap:4%}
+  #legend button {font-size:12px}
+  .ring {max-width:215px;width:41%}
+  #profit {font-size:14px}
+  .steps b {font-size:14px}
+  .steps span {font-size:12px}
+  #stage-copy {font-size:14px;min-height:4.35em;margin-top:-6px}
+}
+@media(max-width:365px){
+  .steps b {font-size:12px}
+  .steps span {font-size:10px}
+  .ring {width:38%}
+  #share {font-size:24px}
+  #slice-name {font-size:10px}
+}
+
+@media(min-width:761px) and (max-height:800px){
+ #economics {padding-block:27px;gap:26px}
+ .charts {padding-top:24px}
+ .charts article {gap:14px}
+ #stage-copy {margin-top:-8px}
+}
+@media(max-width:760px){
+ #business .goals div {font-size:11.5px; max-width:29%;line-height:1.4}
+ #business #flight .model-viewport {mask-image:linear-gradient(transparent,black 22%, black 86%,transparent)}
+}
+
+#business #flight.stills .model-viewport {background-size:cover;background-position:68% center}
+#business #flight.stills :is(.flight-play,.flight-progress,.flight-cams),#business #flight.stills .stops button:before {display:none}
+#business #flight.stills .stops button {border-top:1px solid #bdedff60}
+#business #flight.stills .stops button[aria-pressed=true] {border-color:var(--aqua)}
