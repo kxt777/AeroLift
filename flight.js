@@ -229,7 +229,6 @@ function mountFlight(scene, renderer, rig, stage, reduced) {
   };
   slider.oninput = () => { elapsed = +slider.value; running = false; camInit=false; paint(); sync(); };
   steps.forEach(b => b.onclick = () => { elapsed = +b.dataset.time + 3.2; camInit=false; running = false; paint(); sync(); });
-  document.querySelector('.launch').addEventListener('click', () => { if (elapsed >= duration) {elapsed = 0;camInit=false;} running = true; sync(); });
   new IntersectionObserver(([entry]) => { shown = entry.intersectionRatio >= .35; sync(); }, { threshold: .35 }).observe(stage);
   new ResizeObserver(() => { camera.aspect = viewport.clientWidth / viewport.clientHeight; camera.updateProjectionMatrix(); paint(); }).observe(viewport);
   sync();

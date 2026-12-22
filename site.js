@@ -235,7 +235,7 @@ function enablePointerFeedback(){
   }
   function paint(){
     frame=0;
-    const control=target.closest('.launch,.transport,input[type=range]');
+    const control=target.closest('.transport,input[type=range]');
     const rect=control?.getBoundingClientRect();
     if(active!==control)reset();
     preview.classList.remove('lit');
